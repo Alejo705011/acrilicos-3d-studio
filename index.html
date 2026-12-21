@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acrílicos 3D Studio | Avisos Luminosos y Letras 3D en Pasto</title>
+  <meta
+    name="description"
+    content="Estudio especializado en publicidad visual, avisos luminosos, letras 3D, paletas luminosas, cajas de luz y espejos LED personalizados en Pasto, Nariño."
+  />
+  <meta property="og:title" content="Acrílicos 3D Studio | Publicidad Visual y Avisos Luminosos en Pasto" />
+  <meta
+    property="og:description"
+    content="Transformamos la imagen de tu negocio con avisos luminosos, letras 3D y soluciones publicitarias personalizadas en Pasto, Nariño."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logos/logo-emblem-3d.png" />
+  <link rel="icon" type="image/png" href="assets/logos/logo-emblem-3d.png?v=2" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Interactive Isometric 3D Acrylic Letters Background -->
+  <canvas id="bgLetters3D" class="bg-letters-canvas" aria-hidden="true"></canvas>
+  <div class="bg-letters-vignette" aria-hidden="true"></div>
+
+  <!-- Ambient Background Glow -->
+  <div class="ambient-glow ambient-glow--top" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--mid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="Acrílicos 3D Studio - Inicio">
+        <img src="assets/logos/logo-horizontal-dark.png?v=2" alt="Acrílicos 3D Studio" width="190" height="44" />
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#productos">Productos</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#videos">En acción</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#sectores">Sectores</a>
+        <a href="#cotizar">Cotizar</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://wa.me/573168916803?text=Hola%20Acr%C3%ADlicos%203D%20Studio%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n%20para%20un%20aviso%20publicitario."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm header-cta"
+        >
+          <span class="btn-dot" aria-hidden="true"></span>
+          Cotizar ahora
+        </a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-pulse" aria-hidden="true"></span>
+            Pasto, Nariño · Estudio de Publicidad Visual
+          </div>
+
+          <h1>
+            Transformamos la imagen de tu negocio con
+            <span class="text-glow">avisos luminosos</span> y <span class="text-glow">letras 3D</span>.
+          </h1>
+
+          <p class="hero-lead">
+            Diseñamos, fabricamos e instalamos soluciones publicitarias personalizadas en acrílico
+            con iluminación LED. Combinamos creatividad, materiales e iluminación para que tu marca
+            destaque día y noche.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#cotizar" class="btn btn-primary btn-lg">
+              Solicitar cotización
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#portafolio" class="btn btn-ghost btn-lg">
+              Ver trabajos reales
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>Fabricación a la medida</strong>
+              <span>Dimensiones, acabados e iluminación según tu espacio</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <strong>Asesoría integral</strong>
+              <span>Desde el diseño hasta la instalación de tu proyecto</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-stage">
+            <figure class="hero-card hero-card--main">
+              <img
+                src="assets/projects/letras-3d-alterman.jpg"
+                alt="Letras 3D corporativas retroiluminadas con luz LED"
+                loading="eager"
+              />
+              <figcaption>
+                <span class="tag-mini">Letras 3D LED</span>
+                <span>Retroiluminación corporativa</span>
+              </figcaption>
+            </figure>
+
+            <figure class="hero-card hero-card--float-top">
+              <img
+                src="assets/projects/circular-beria-barberia.jpg"
+                alt="Aviso circular retroiluminado cálido para barbería"
+                loading="eager"
+              />
+              <figcaption>Aviso circular LED</figcaption>
+            </figure>
+
+            <figure class="hero-card hero-card--float-bottom">
+              <img
+                src="assets/projects/aviso-nuestro-bar.jpg"
+                alt="Aviso personalizado con retroiluminación LED cálida"
+                loading="eager"
+              />
+              <figcaption>Diseño personalizado</figcaption>
+            </figure>
+
+            <div class="hero-emblem-badge" aria-hidden="true">
+              <img src="assets/logos/logo-emblem-3d.png?v=2" alt="" width="86" height="86" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Strip -->
+    <section class="value-strip" aria-label="Propuesta de valor">
+      <div class="container value-grid">
+        <div class="value-card reveal">
+          <div class="value-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Soluciones tridimensionales</h3>
+          <p>Acabados en acrílico y materiales seleccionados con volumen, limpieza y presencia profesional.</p>
+        </div>
+
+        <div class="value-card reveal">
+          <div class="value-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+          </div>
+          <h3>Iluminación LED integrada</h3>
+          <p>Luz frontal, retroiluminación y efecto neón diseñados para atraer miradas a cualquier hora.</p>
+        </div>
+
+        <div class="value-card reveal">
+          <div class="value-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          </div>
+          <h3>Diseño personalizado</h3>
+          <p>Cada aviso se adapta a la identidad visual de tu marca, arquitectura de tu local y presupuesto.</p>
+        </div>
+
+        <div class="value-card reveal">
+          <div class="value-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Sede en Pasto y envíos</h3>
+          <p>Atendemos proyectos en Pasto, Nariño y desarrollamos trabajos para otras ciudades de Colombia.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products / Specialties -->
+    <section class="section" id="productos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Nuestra Especialidad</span>
+          <h2>Líneas de fabricación personalizada</h2>
+          <p>
+            No somos una imprenta genérica. Somos un estudio enfocado en fabricar elementos
+            publicitarios físicos, modernos y luminosos pensados para elevar el valor percibido de tu negocio.
+          </p>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Rendered dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="section section--alt" id="portafolio">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <span class="section-kicker">Portafolio Real</span>
+            <h2>Proyectos que ya iluminan negocios</h2>
+            <p>
+              Explora una selección de trabajos fabricados en acrílico, letras 3D, paletas
+              luminosas, cajas de luz y neón LED. Haz clic en cualquier foto para ampliarla.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" id="portfolioFilters" role="tablist" aria-label="Filtrar proyectos por categoría">
+          <button type="button" class="filter-btn is-active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+          <button type="button" class="filter-btn" data-filter="avisos" role="tab" aria-selected="false">Avisos y Fachadas</button>
+          <button type="button" class="filter-btn" data-filter="letras3d" role="tab" aria-selected="false">Letras 3D</button>
+          <button type="button" class="filter-btn" data-filter="paletas" role="tab" aria-selected="false">Paletas y Cajas de Luz</button>
+          <button type="button" class="filter-btn" data-filter="especiales" role="tab" aria-selected="false">Neón y Especiales</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Rendered dynamically from js/data.js -->
+        </div>
+
+        <div class="portfolio-more reveal" id="portfolioMoreWrap">
+          <button type="button" class="btn btn-ghost" id="togglePortfolioBtn">
+            Ver todo el portafolio
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Videos Showcase -->
+    <section class="section" id="videos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Iluminación en Movimiento</span>
+          <h2>Proyectos reales en acción</h2>
+          <p>
+            Mira de cerca el volumen, los acabados y el impacto real del encendido LED en
+            paletas bifaciales y letras tridimensionales.
+          </p>
+        </div>
+
+        <div class="videos-grid" id="videosGrid">
+          <!-- Rendered dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Process -->
+    <section class="section section--alt" id="servicios">
+      <div class="container">
+        <div class="services-layout">
+          <div class="services-intro reveal">
+            <span class="section-kicker">Servicios y Proceso</span>
+            <h2>Acompañamiento completo de principio a fin</h2>
+            <p>
+              Cada proyecto varía en dimensiones, materiales, acabados, iluminación y complejidad.
+              Por eso trabajamos paso a paso contigo para lograr un resultado limpio y duradero.
+            </p>
+
+            <ul class="services-checklist">
+              <li>Asesoría personalizada para proyectos publicitarios</li>
+              <li>Diseño y adaptación de identidad visual al formato físico</li>
+              <li>Fabricación de avisos, cajas de luz y letras tridimensionales</li>
+              <li>Integración de iluminación LED para interior y exterior</li>
+              <li>Renovación de imagen de establecimientos comerciales</li>
+              <li>Instalación profesional según características del proyecto</li>
+            </ul>
+
+            <div class="coverage-note">
+              <strong>Cobertura e instalación:</strong>
+              Nuestra sede principal está en <strong>Pasto, Nariño</strong>. También desarrollamos
+              proyectos para clientes en otras ciudades de Colombia; la instalación se confirma
+              previamente evaluando ubicación, dimensiones y requerimientos técnicos de cada trabajo.
+            </div>
+          </div>
+
+          <div class="process-steps">
+            <article class="step-card reveal">
+              <span class="step-num">01</span>
+              <div>
+                <h3>Asesoría y diagnóstico</h3>
+                <p>Revisamos tu idea, tipo de negocio, fachada o espacio interior y definimos la solución publicitaria ideal.</p>
+              </div>
+            </article>
+
+            <article class="step-card reveal">
+              <span class="step-num">02</span>
+              <div>
+                <h3>Diseño y personalización</h3>
+                <p>Definimos materiales, colores, espesores, tipografía e iluminación LED para proyectar una imagen profesional.</p>
+              </div>
+            </article>
+
+            <article class="step-card reveal">
+              <span class="step-num">03</span>
+              <div>
+                <h3>Fabricación en detalle</h3>
+                <p>Elaboramos cada pieza en acrílico y estructura con atención a los detalles, terminados limpios y pruebas de encendido.</p>
+              </div>
+            </article>
+
+            <article class="step-card reveal">
+              <span class="step-num">04</span>
+              <div>
+                <h3>Entrega e instalación</h3>
+                <p>Coordinamos la instalación en tu establecimiento o el despacho seguro de acuerdo con la ubicación y alcance acordado.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sectors / Clients -->
+    <section class="section" id="sectores">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">¿Para quién fabricamos?</span>
+          <h2>Impulsamos la presencia visual de todo tipo de negocios</h2>
+          <p>
+            Ayudamos a locales comerciales, marcas consolidadas y emprendedores a proyectar una
+            imagen más atractiva, profesional y diferenciada.
+          </p>
+        </div>
+
+        <div class="sectors-grid reveal">
+          <div class="sector-pill"><span>🍽️</span> Restaurantes</div>
+          <div class="sector-pill"><span>🍸</span> Discotecas y bares</div>
+          <div class="sector-pill"><span>💊</span> Droguerías</div>
+          <div class="sector-pill"><span>🛍️</span> Tiendas comerciales</div>
+          <div class="sector-pill"><span>🛒</span> Supermercados</div>
+          <div class="sector-pill"><span>🏥</span> Clínicas y centros médicos</div>
+          <div class="sector-pill"><span>🏨</span> Hoteles</div>
+          <div class="sector-pill"><span>💈</span> Barberías y peluquerías</div>
+          <div class="sector-pill"><span>🏬</span> Centros comerciales</div>
+          <div class="sector-pill"><span>🏢</span> Empresas y marcas</div>
+          <div class="sector-pill"><span>🚀</span> Emprendedores</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive WhatsApp Quote Builder -->
+    <section class="section section--quote" id="cotizar">
+      <div class="container">
+        <div class="quote-box reveal">
+          <div class="quote-info">
+            <span class="section-kicker">Cotización Personalizada</span>
+            <h2>Cuéntanos sobre tu proyecto y recibe asesoría</h2>
+            <p>
+              Completa los datos básicos de tu aviso o letra 3D. Al enviar, generaremos tu
+              solicitud ordenada directamente en nuestro <strong>WhatsApp</strong> para atenderte más rápido.
+            </p>
+
+            <div class="quote-reference-banner" id="quoteReferenceBanner" hidden>
+              <span>Proyecto de referencia seleccionado:</span>
+              <strong id="quoteReferenceText"></strong>
+              <button type="button" id="clearReferenceBtn" aria-label="Quitar referencia">×</button>
+            </div>
+
+            <div class="quote-brand-card">
+              <img src="assets/logos/logo-emblem-3d.png?v=2" alt="Emblema Acrílicos 3D Studio" width="64" height="64" />
+              <div>
+                <strong>Atención directa en estudio</strong>
+                <p>Lunes a viernes · 8:00 a. m. – 12:00 m. y 2:00 p. m. – 6:00 p. m.</p>
+                <a href="tel:+573168916803">+57 316 891 6803</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="quote-form" id="quoteForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="qName">Tu nombre o negocio *</label>
+                <input type="text" id="qName" name="name" placeholder="Ej. Café Central / Laura Gómez" required />
+              </div>
+
+              <div class="form-field">
+                <label for="qBusinessType">Tipo de negocio</label>
+                <select id="qBusinessType" name="businessType">
+                  <option value="Restaurante / Café">Restaurante / Café</option>
+                  <option value="Bar / Discoteca">Bar / Discoteca</option>
+                  <option value="Tienda comercial">Tienda comercial</option>
+                  <option value="Clínica / Centro médico">Clínica / Centro médico</option>
+                  <option value="Droguería">Droguería</option>
+                  <option value="Barbería / Peluquería">Barbería / Peluquería</option>
+                  <option value="Hotel">Hotel</option>
+                  <option value="Supermercado">Supermercado</option>
+                  <option value="Empresa / Oficina">Empresa / Oficina</option>
+                  <option value="Emprendimiento / Otro">Emprendimiento / Otro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="qProduct">Producto que necesitas *</label>
+                <select id="qProduct" name="product" required>
+                  <option value="Aviso luminoso">Aviso luminoso</option>
+                  <option value="Letras 3D">Letras 3D</option>
+                  <option value="Paleta luminosa">Paleta luminosa</option>
+                  <option value="Caja de luz">Caja de luz</option>
+                  <option value="Espejo luminoso tipo Instagram">Espejo luminoso tipo Instagram</option>
+                  <option value="Aviso tipo neón LED">Aviso tipo neón LED</option>
+                  <option value="Logotipo corporativo en acrílico">Logotipo corporativo en acrílico</option>
+                  <option value="Renovación de fachada / Varios">Renovación de fachada / Varios</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="qLighting">¿Con iluminación LED?</label>
+                <select id="qLighting" name="lighting">
+                  <option value="Sí, con iluminación LED">Sí, con iluminación LED</option>
+                  <option value="Sin iluminación">Sin iluminación</option>
+                  <option value="Quiero asesoría">Quiero asesoría</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="qDimensions">Medidas aproximadas</label>
+                <input type="text" id="qDimensions" name="dimensions" placeholder="Ej. 2 m x 0.80 m (o aún sin medidas)" />
+              </div>
+
+              <div class="form-field">
+                <label for="qCity">Ciudad del proyecto</label>
+                <input type="text" id="qCity" name="city" value="Pasto, Nariño" placeholder="Ej. Pasto, Nariño" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="qDetails">Cuéntanos tu idea (si ya tienes logo, si es interior/exterior, etc.)</label>
+              <textarea id="qDetails" name="details" rows="3" placeholder="Ej. Queremos renovar la fachada con letras 3D retroiluminadas en luz cálida y ya contamos con el logotipo."></textarea>
+            </div>
+
+            <p class="form-error" id="formError" role="alert" hidden></p>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                Enviar cotización por WhatsApp
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4Z"/></svg>
+              </button>
+              <button type="button" class="btn btn-ghost btn-full" id="sendEmailQuoteBtn">
+                Enviar solicitud por correo
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section--alt" id="contacto">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Contacto y Ubicación</span>
+          <h2>Visítanos o escríbenos directamente</h2>
+          <p>Estamos en Pasto, Nariño listos para asesorarte en tu próximo proyecto de publicidad visual.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a
+            href="https://wa.me/573168916803?text=Hola%20Acr%C3%ADlicos%203D%20Studio%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card reveal"
+          >
+            <span class="contact-label">WhatsApp</span>
+            <strong>+57 316 891 6803</strong>
+            <span class="contact-sub">Respuesta comercial y cotizaciones&nbsp;→</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/acrilicos3dstudio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card reveal"
+          >
+            <span class="contact-label">Instagram</span>
+            <strong>@Acrilicos3DStudio</strong>
+            <span class="contact-sub">Mira más trabajos y procesos&nbsp;→</span>
+          </a>
+
+          <a href="mailto:acrilicos3Dstudio@gmail.com" class="contact-card reveal">
+            <span class="contact-label">Correo electrónico</span>
+            <strong>acrilicos3Dstudio@gmail.com</strong>
+            <span class="contact-sub">Envíanos tu logo o planos&nbsp;→</span>
+          </a>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Calle+13+%2320-19+Las+Americas+Pasto+Narino+Colombia"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card reveal"
+          >
+            <span class="contact-label">Dirección en Pasto</span>
+            <strong>Calle 13 #20-19, Las Américas</strong>
+            <span class="contact-sub">Abrir en Google Maps · Lun–Vie 8–12 y 2–6 p. m.&nbsp;→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logos/logo-horizontal-dark.png?v=2" alt="Acrílicos 3D Studio" width="180" height="42" />
+        <p>
+          Estudio especializado en avisos luminosos, letras 3D, paletas luminosas, cajas de luz y
+          publicidad personalizada en acrílico.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Secciones</h4>
+        <a href="#productos">Productos</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#videos">Proyectos en acción</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#cotizar">Cotizar</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/573168916803" target="_blank" rel="noopener noreferrer">WhatsApp: 316 891 6803</a>
+        <a href="https://www.instagram.com/acrilicos3dstudio/" target="_blank" rel="noopener noreferrer">Instagram: @Acrilicos3DStudio</a>
+        <a href="mailto:acrilicos3Dstudio@gmail.com">acrilicos3Dstudio@gmail.com</a>
+        <span>Calle 13 #20-19, Las Américas · Pasto, Nariño</span>
+        <span>Lun a Vie: 8:00 a. m. – 12:00 m. / 2:00 p. m. – 6:00 p. m.</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear"></span> Acrílicos 3D Studio · Pasto, Nariño, Colombia.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/573168916803?text=Hola%20Acr%C3%ADlicos%203D%20Studio%2C%20quiero%20cotizar%20un%20proyecto%20publicitario."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Escribir por WhatsApp a Acrílicos 3D Studio"
+  >
+    <svg width="26" height="26" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16.01 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.1 28.9l6.67-1.75a12.75 12.75 0 0 0 6.24 1.63h.01c7.06 0 12.79-5.73 12.79-12.8 0-3.42-1.33-6.63-3.75-9.05A12.7 12.7 0 0 0 16.01 3.2Zm0 23.4h-.01a10.6 10.6 0 0 1-5.41-1.48l-.39-.23-3.96 1.04 1.06-3.86-.25-.4a10.57 10.57 0 0 1-1.62-5.67c0-5.85 4.76-10.61 10.61-10.61 2.83 0 5.5 1.1 7.5 3.11a10.55 10.55 0 0 1 3.1 7.5c0 5.86-4.76 10.6-10.63 10.6Zm5.82-7.95c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.71.16-.21.32-.82 1.03-1.01 1.25-.18.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.71-1.72-.98-2.36-.26-.62-.52-.54-.71-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66 0 1.57 1.14 3.09 1.3 3.3.16.21 2.25 3.43 5.44 4.81.76.33 1.35.52 1.81.67.76.24 1.45.21 2 .13.61-.09 1.88-.77 2.15-1.51.26-.74.26-1.38.18-1.51-.08-.13-.29-.21-.61-.37Z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada del proyecto" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar">×</button>
+      <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightboxPrev" aria-label="Proyecto anterior">‹</button>
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightboxImg" />
+        <figcaption class="lightbox-caption">
+          <div>
+            <span class="tag-mini" id="lightboxCategory"></span>
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxDesc"></p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="lightboxQuoteBtn">
+            Cotizar uno similar
+          </button>
+        </figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-nav--next" id="lightboxNext" aria-label="Siguiente proyecto">›</button>
+    </div>
+  </div>
+
+  <script src="js/bg-3d-letters.js?v=2"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
