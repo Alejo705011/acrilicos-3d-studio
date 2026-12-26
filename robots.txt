@@ -1,0 +1,17 @@
+# Permitir indexación en buscadores
+User-agent: *
+Allow: /
+
+# Permitir búsqueda de ChatGPT
+User-agent: OAI-SearchBot
+Allow: /
+
+# Permitir acceso de ChatGPT cuando un usuario lo solicite
+User-agent: ChatGPT-User
+Allow: /
+
+# Permitir rastreo de modelos de OpenAI (opcional)
+User-agent: GPTBot
+Allow: /
+
+Sitemap: https://acrilicos3dstudio.com/sitemap.xml
