@@ -1749,6 +1749,82 @@ h2 em,
 }
 
 /* =========================================================
+   8B. LOCAL SEO FAQ ACCORDION
+   ========================================================= */
+.faq-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--junta);
+}
+
+.faq-item {
+  border-radius: var(--radius-md);
+  background: rgba(16, 16, 20, 0.88);
+  border: 1px solid var(--line);
+  transition: border-color 0.25s ease, background 0.25s ease;
+  overflow: hidden;
+}
+
+.faq-item[open] {
+  border-color: rgba(253, 215, 1, 0.42);
+  background: rgba(20, 20, 25, 0.94);
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.35rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  font-size: clamp(1rem, 0.95rem + 0.35vw, 1.15rem);
+  font-weight: 500;
+  color: var(--cream);
+  line-height: 1.35;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  display: grid;
+  place-items: center;
+  font-family: var(--display);
+  font-size: 1rem;
+  color: var(--accent);
+  transition: transform 0.28s var(--ease-out), background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+}
+
+.faq-item p {
+  margin: 0;
+  padding: 0 1.5rem 1.45rem;
+  max-width: 78ch;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.68;
+}
+
+.faq-item p strong {
+  color: var(--cream);
+  font-weight: 600;
+}
+
+/* =========================================================
    9. MONUMENTAL FOOTER
    ========================================================= */
 .site-footer {

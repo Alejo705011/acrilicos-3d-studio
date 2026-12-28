@@ -15,6 +15,7 @@
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://acrilicos3dstudio.com/" />
 
+  <meta property="og:site_name" content="Acrílicos 3D Studio" />
   <meta property="og:title" content="Acrílicos 3D Studio | Avisos Luminosos y Letras 3D en Pasto" />
   <meta
     property="og:description"
@@ -24,6 +25,22 @@
   <meta property="og:locale" content="es_CO" />
   <meta property="og:url" content="https://acrilicos3dstudio.com/" />
   <meta property="og:image" content="https://acrilicos3dstudio.com/assets/projects/letras-3d-alterman.jpg" />
+  <meta property="og:image:alt" content="Letras 3D en acrílico con retroiluminación LED fabricadas por Acrílicos 3D Studio en Pasto" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Acrílicos 3D Studio | Avisos Luminosos y Letras 3D en Pasto" />
+  <meta
+    name="twitter:description"
+    content="Fábrica de avisos luminosos, letras 3D en acrílico, paletas LED, cajas de luz y fachadas comerciales en Pasto, Nariño."
+  />
+  <meta name="twitter:image" content="https://acrilicos3dstudio.com/assets/projects/letras-3d-alterman.jpg" />
+
+  <meta name="geo.region" content="CO-NAR" />
+  <meta name="geo.placename" content="Pasto, Nariño" />
+  <meta name="geo.position" content="1.2039;-77.2750" />
+  <meta name="ICBM" content="1.2039, -77.2750" />
+
+  <link rel="preload" as="image" href="assets/projects/letras-3d-alterman.jpg" fetchpriority="high" />
 
   <link rel="icon" href="favicon.ico?v=4" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/logos/favicon-32x32.png?v=4" />
@@ -38,47 +55,142 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="css/styles.css?v=3" />
+  <link rel="stylesheet" href="css/styles.css?v=4" />
 
-  <!-- Local Business Structured Data (SEO Pasto, Nariño) -->
+  <!-- Structured Data Graph: LocalBusiness + WebSite + FAQPage (SEO Pasto, Nariño) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Acrílicos 3D Studio",
-      "description": "Estudio especializado en publicidad visual, avisos luminosos, letras 3D en acrílico, paletas luminosas, cajas de luz y renovación de fachadas comerciales en Pasto, Nariño.",
-      "url": "https://acrilicos3dstudio.com/",
-      "image": "https://acrilicos3dstudio.com/assets/logos/logo-emblem-3d.png",
-      "telephone": "+573168916803",
-      "email": "acrilicos3Dstudio@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Calle 13 #20-19, Barrio Las Américas",
-        "addressLocality": "Pasto",
-        "addressRegion": "Nariño",
-        "addressCountry": "CO"
-      },
-      "areaServed": [
-        { "@type": "City", "name": "Pasto" },
-        { "@type": "State", "name": "Nariño" },
-        { "@type": "Country", "name": "Colombia" }
-      ],
-      "openingHoursSpecification": [
+      "@graph": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "08:00",
-          "closes": "12:00"
+          "@type": "LocalBusiness",
+          "@id": "https://acrilicos3dstudio.com/#business",
+          "name": "Acrílicos 3D Studio",
+          "alternateName": ["Clase Studio", "Acrilicos 3D", "Acrilicos 3D Studio Pasto"],
+          "description": "Estudio especializado en publicidad visual en Pasto, Nariño (anteriormente Clase Studio). Diseño, fabricación personalizada e instalación de avisos luminosos, letras 3D en acrílico, paletas luminosas, cajas de luz, logos corporativos, neón LED y renovación de fachadas comerciales.",
+          "url": "https://acrilicos3dstudio.com/",
+          "logo": "https://acrilicos3dstudio.com/assets/logos/logo-emblem-3d.png",
+          "image": [
+            "https://acrilicos3dstudio.com/assets/projects/letras-3d-alterman.jpg",
+            "https://acrilicos3dstudio.com/assets/projects/aviso-balcon-narino.jpg",
+            "https://acrilicos3dstudio.com/assets/projects/fachada-el-asado-noche.jpg"
+          ],
+          "telephone": "+573168916803",
+          "email": "acrilicos3Dstudio@gmail.com",
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Calle 13 #20-19, Barrio Las Américas",
+            "addressLocality": "Pasto",
+            "addressRegion": "Nariño",
+            "postalCode": "520001",
+            "addressCountry": "CO"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 1.2039,
+            "longitude": -77.2750
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Calle+13+%2320-19+Las+Americas+Pasto+Narino+Colombia",
+          "areaServed": [
+            { "@type": "City", "name": "Pasto" },
+            { "@type": "State", "name": "Nariño" },
+            { "@type": "Country", "name": "Colombia" }
+          ],
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "08:00",
+              "closes": "12:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "14:00",
+              "closes": "18:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Saturday"],
+              "opens": "09:00",
+              "closes": "13:00"
+            }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Servicios de Publicidad Visual y Avisos en Acrílico",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Avisos luminosos LED en Pasto" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Letras 3D en acrílico" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Letras luminosas para fachadas" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Paletas publicitarias luminosas" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cajas de luz en acrílico" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Logos corporativos en acrílico 3D" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Avisos decorativos, neón LED y espejos luminosos" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Renovación de fachadas comerciales en Pasto" } }
+            ]
+          },
+          "sameAs": [
+            "https://www.instagram.com/acrilicos3dstudio/",
+            "https://www.facebook.com/profile.php?id=61594831546748"
+          ]
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "14:00",
-          "closes": "18:00"
+          "@type": "WebSite",
+          "@id": "https://acrilicos3dstudio.com/#website",
+          "url": "https://acrilicos3dstudio.com/",
+          "name": "Acrílicos 3D Studio",
+          "alternateName": "Clase Studio",
+          "inLanguage": "es-CO",
+          "publisher": { "@id": "https://acrilicos3dstudio.com/#business" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://acrilicos3dstudio.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué tipos de avisos luminosos y letras 3D fabrican en Pasto?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fabricamos avisos luminosos LED, letras 3D en acrílico con luz frontal o retroiluminación, paletas publicitarias circulares y bifaciales, cajas de luz, logos corporativos 3D, avisos en neón LED, espejos luminosos tipo Instagram y renovación integral de fachadas comerciales en Pasto, Nariño."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Acrílicos 3D Studio era anteriormente Clase Studio?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí. Evolucionamos nuestra marca de Clase Studio a Acrílicos 3D Studio para reflejar nuestra especialidad en avisos luminosos y letras 3D en acrílico. Seguimos atendiéndote en la misma dirección en Pasto (Calle 13 #20-19, Barrio Las Américas) y con el mismo número de WhatsApp (+57 316 891 6803)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Hacen instalación en Pasto y envíos a otras ciudades de Nariño y Colombia?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Realizamos fabricación e instalación profesional en Pasto y municipios cercanos de Nariño. También fabricamos proyectos a la medida con despacho seguro para otras ciudades de Colombia y evaluamos viabilidad de instalación según el proyecto."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cómo solicito una cotización para el aviso de mi negocio?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Puedes cotizar por WhatsApp al +57 316 891 6803 o usando el formulario de esta página. Solo cuéntanos el tipo de aviso que buscas, las medidas aproximadas y, si es posible, envíanos una foto de tu fachada o tu logotipo para asesorarte sin compromiso."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuál es el horario de atención y ubicación del taller en Pasto?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Estamos ubicados en la Calle 13 #20-19, Barrio Las Américas, Pasto, Nariño. Atendemos de lunes a viernes de 8:00 a. m. a 12:00 m. y de 2:00 p. m. a 6:00 p. m., y los sábados de 9:00 a. m. a 1:00 p. m."
+              }
+            }
+          ]
         }
-      ],
-      "sameAs": [
-        "https://www.instagram.com/acrilicos3dstudio/"
       ]
     }
   </script>
@@ -174,7 +286,29 @@
     <!-- 1. CINEMATIC HERO CAROUSEL (100dvh with clip-path curtain transitions) -->
     <section class="portada" id="inicio" aria-label="Presentación principal">
       <div class="portada__slides" id="heroSlides">
-        <!-- Rendered from js/data.js -->
+        <!-- Static Slide 0 for instant LCP & Googlebot H1 indexing; hydrated with all 4 slides in js/main.js -->
+        <article class="hero-slide is-active" data-slide="0">
+          <div class="hero-slide__media">
+            <img src="assets/projects/letras-3d-alterman.jpg" alt="Avisos luminosos y letras 3D en acrílico en Pasto — Acrílicos 3D Studio" style="object-position:65% 48%" loading="eager" fetchpriority="high" />
+          </div>
+          <div class="hero-slide__content">
+            <div class="hero-slide__inner">
+              <span class="eyebrow">Pasto, Nariño · Fabricación Personalizada</span>
+              <h1>Transformamos tu negocio en Pasto con <em>avisos luminosos</em> y letras 3D.</h1>
+              <p>Diseñamos, fabricamos e instalamos soluciones publicitarias en acrílico con iluminación LED que hacen destacar tu marca día y noche.</p>
+              <div class="hero-slide__ctas">
+                <a href="https://wa.me/573168916803?text=Hola%20Acr%C3%ADlicos%203D%20Studio%2C%20quiero%20cotizar%20un%20aviso%20luminoso%20o%20letras%203D." target="_blank" rel="noopener noreferrer" class="btn btn--accent btn--lg" data-cursor="Cotizar">
+                  <span>Cotizar por WhatsApp</span>
+                  <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+                <a href="#portafolio" class="btn btn--glass btn--lg">
+                  <span>Ver portafolio</span>
+                  <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
 
       <!-- Subtle floating emblem stamp -->
@@ -506,12 +640,79 @@
       </div>
     </section>
 
+    <!-- 7B. LOCAL SEO FAQ ACCORDION -->
+    <section class="bloque" id="preguntas">
+      <div class="wrap">
+        <header class="cab reveal">
+          <div class="cab__left">
+            <span class="eyebrow">07 · Preguntas Frecuentes</span>
+            <h2>Resolvemos tus <em>dudas rápidas</em></h2>
+          </div>
+          <div class="cab__right">
+            <p>
+              Información clave sobre tiempos, instalación en Pasto y Nariño, fabricación en
+              acrílico LED y nuestra evolución de <strong>Clase Studio</strong> a <strong>Acrílicos 3D Studio</strong>.
+            </p>
+          </div>
+        </header>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary>¿Qué tipos de avisos luminosos y letras 3D fabrican en Pasto?</summary>
+            <p>
+              Fabricamos avisos luminosos LED, letras 3D en acrílico con luz frontal o retroiluminación,
+              paletas publicitarias circulares y bifaciales, cajas de luz, logos corporativos 3D, avisos
+              en neón LED, espejos luminosos tipo Instagram y renovación integral de fachadas comerciales
+              en Pasto y Nariño.
+            </p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>¿Acrílicos 3D Studio era anteriormente Clase Studio?</summary>
+            <p>
+              Sí. Evolucionamos nuestra marca de <strong>Clase Studio</strong> a <strong>Acrílicos 3D Studio</strong>
+              para reflejar nuestra especialidad en avisos luminosos y letras tridimensionales en acrílico.
+              Seguimos atendiéndote en el mismo local en Pasto (Calle 13 #20-19, Barrio Las Américas) y con
+              el mismo WhatsApp (+57 316 891 6803).
+            </p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>¿Hacen instalación en Pasto y envíos a otras ciudades de Nariño y Colombia?</summary>
+            <p>
+              Realizamos fabricación e instalación profesional en Pasto y municipios cercanos de Nariño.
+              También producimos avisos a la medida con despacho seguro hacia otras ciudades de Colombia,
+              evaluando viabilidad de montaje según el proyecto.
+            </p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>¿Cómo solicito una cotización para el aviso de mi negocio?</summary>
+            <p>
+              Puedes escribirnos por WhatsApp al <strong>+57 316 891 6803</strong> o completar el formulario
+              de cotización más abajo. Solo cuéntanos qué tipo de aviso necesitas, las medidas aproximadas y,
+              si tienes, una foto de tu fachada o tu logo para asesorarte sin compromiso.
+            </p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>¿Cuál es el horario de atención y la dirección del taller en Pasto?</summary>
+            <p>
+              Nos encuentras en la <strong>Calle 13 #20-19, Barrio Las Américas, Pasto, Nariño</strong>.
+              Atendemos de lunes a viernes de 8:00 a. m. a 12:00 m. y de 2:00 p. m. a 6:00 p. m., y los
+              sábados de 9:00 a. m. a 1:00 p. m.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- 8. INTERACTIVE QUOTE BUILDER & DIRECT CONTACT -->
-    <section class="bloque" id="cotizar">
+    <section class="bloque bloque--surface" id="cotizar">
       <div class="wrap">
         <div class="quote-shell reveal">
           <div class="quote-shell__info">
-            <span class="eyebrow">07 · Cotización Rápida</span>
+            <span class="eyebrow">08 · Cotización Rápida</span>
             <h2>Cotiza tu aviso <em>hoy mismo</em></h2>
             <p>
               Completa estos datos y abriremos tu solicitud organizada directamente en nuestro
@@ -529,7 +730,7 @@
               <div>
                 <strong>Acrílicos 3D Studio · Pasto</strong>
                 <p>Calle 13 #20-19, Barrio Las Américas</p>
-                <p>Lun a Vie · 8:00 a. m. – 12:00 m. y 2:00 p. m. – 6:00 p. m.</p>
+                <p>Lun–Vie: 8:00 a. m.–12:00 m. y 2:00–6:00 p. m. · Sáb: 9:00 a. m.–1:00 p. m.</p>
               </div>
             </div>
           </div>
@@ -655,7 +856,7 @@
           >
             <span class="eyebrow eyebrow--compact">Ubicación · Pasto</span>
             <strong>Calle 13 #20-19, Las Américas</strong>
-            <span class="contact-tile__sub">Lun–Vie 8–12 y 2–6 p. m.&nbsp;↗</span>
+            <span class="contact-tile__sub">Lun–Vie 8–12 y 2–6 · Sáb 9–1 p. m.&nbsp;↗</span>
           </a>
         </div>
       </div>
@@ -679,7 +880,8 @@
         <div class="footer-quick-links">
           <a href="https://wa.me/573168916803" target="_blank" rel="noopener noreferrer">+57 316 891 6803 ↗</a>
           <a href="mailto:acrilicos3Dstudio@gmail.com">acrilicos3Dstudio@gmail.com ↗</a>
-          <a href="https://www.instagram.com/acrilicos3dstudio/" target="_blank" rel="noopener noreferrer">@Acrilicos3DStudio ↗</a>
+          <a href="https://www.instagram.com/acrilicos3dstudio/" target="_blank" rel="noopener noreferrer">Instagram @Acrilicos3DStudio ↗</a>
+          <a href="https://www.facebook.com/profile.php?id=61594831546748" target="_blank" rel="noopener noreferrer">Facebook Acrílicos 3D Studio ↗</a>
         </div>
       </div>
     </div>
@@ -716,6 +918,9 @@
         <span>Calle 13 #20-19, Las Américas</span>
         <span>Pasto, Nariño · Colombia</span>
         <span>Lun a Vie: 8–12 m. y 2–6 p. m.</span>
+        <span>Sábados: 9:00 a. m. – 1:00 p. m.</span>
+        <a href="https://www.facebook.com/profile.php?id=61594831546748" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        <a href="https://www.instagram.com/acrilicos3dstudio/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
         <a href="#cotizar">Solicitar cotización →</a>
       </div>
     </div>
@@ -779,8 +984,8 @@
     </div>
   </div>
 
-  <script src="js/bg-3d-letters.js?v=3"></script>
-  <script src="js/data.js?v=3"></script>
-  <script src="js/main.js?v=3"></script>
+  <script src="js/bg-3d-letters.js?v=4"></script>
+  <script src="js/data.js?v=4"></script>
+  <script src="js/main.js?v=4"></script>
 </body>
 </html>

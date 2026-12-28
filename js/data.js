@@ -7,8 +7,9 @@ window.STUDIO_CONFIG = {
   whatsappNumber: "573168916803",
   email: "acrilicos3Dstudio@gmail.com",
   instagram: "https://www.instagram.com/acrilicos3dstudio/",
+  facebook: "https://www.facebook.com/profile.php?id=61594831546748",
   address: "Calle 13 #20-19, Las Américas – Pasto, Nariño",
-  hours: "Lunes a viernes, 8:00 a. m. – 12:00 m. y 2:00 p. m. – 6:00 p. m."
+  hours: "Lunes a viernes, 8:00 a. m. – 12:00 m. y 2:00 p. m. – 6:00 p. m. · Sábados, 9:00 a. m. – 1:00 p. m."
 };
 
 /* 1. HERO CAROUSEL SLIDES (4 editorial scenes) */
@@ -17,7 +18,7 @@ window.HERO_SLIDES = [
     num: "01",
     tabLabel: "Publicidad 3D",
     kicker: "Pasto, Nariño · Fabricación Personalizada",
-    headline: 'Transformamos tu negocio con <em>avisos luminosos</em> y letras 3D.',
+    headline: 'Transformamos tu negocio en Pasto con <em>avisos luminosos</em> y letras 3D.',
     subcopy:
       "Diseñamos, fabricamos e instalamos soluciones publicitarias en acrílico con iluminación LED que hacen destacar tu marca día y noche.",
     image: "assets/projects/letras-3d-alterman.jpg",

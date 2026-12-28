@@ -1,9 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://acrilicos3dstudio.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://acrilicos3dstudio.com/assets/projects/letras-3d-alterman.jpg</image:loc>
+      <image:title>Letras 3D en acrílico retroiluminadas LED en Pasto — Acrílicos 3D Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://acrilicos3dstudio.com/assets/projects/aviso-balcon-narino.jpg</image:loc>
+      <image:title>Aviso luminoso y letras 3D para restaurante en Pasto, Nariño</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://acrilicos3dstudio.com/assets/projects/fachada-el-asado-noche.jpg</image:loc>
+      <image:title>Fachada comercial iluminada con aviso LED en Pasto</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://acrilicos3dstudio.com/assets/projects/paleta-jdr-licores.jpg</image:loc>
+      <image:title>Paleta publicitaria circular luminosa LED en acrílico</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://acrilicos3dstudio.com/assets/projects/espejo-luminoso-instagram.jpg</image:loc>
+      <image:title>Espejo luminoso tipo Instagram con neón LED en Pasto</image:title>
+    </image:image>
   </url>
 </urlset>
