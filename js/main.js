@@ -15,6 +15,41 @@ document.addEventListener("DOMContentLoaded", () => {
   const yearEl = document.getElementById("currentYear");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  // Safe Google Analytics 4 event helper
+  const trackEvent = (eventName, params = {}) => {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", eventName, params);
+    }
+  };
+
+  // Track outbound WhatsApp, Social & Google Maps clicks
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest("a[href]");
+    if (!link) return;
+    const href = link.getAttribute("href") || "";
+    if (href.includes("wa.me")) {
+      const location = link.classList.contains("wa-fab")
+        ? "floating_fab"
+        : link.closest("header")
+          ? "header"
+          : link.closest("footer")
+            ? "footer"
+            : link.closest("#inicio")
+              ? "hero"
+              : link.closest("#contacto")
+                ? "contact_tile"
+                : "section_cta";
+      trackEvent("whatsapp_click", { link_location: location });
+      trackEvent("generate_lead", { method: "whatsapp_direct", link_location: location });
+    } else if (href.includes("instagram.com")) {
+      trackEvent("social_click", { network: "instagram" });
+    } else if (href.includes("facebook.com")) {
+      trackEvent("social_click", { network: "facebook" });
+    } else if (href.includes("google.com/maps")) {
+      trackEvent("maps_click", { destination: "pasto_taller" });
+    }
+  });
+
   /* ---------------------------------------------------------
      1. STICKY HEADER & FULL-SCREEN MOBILE DRAWER
      --------------------------------------------------------- */
@@ -626,6 +661,11 @@ document.addEventListener("DOMContentLoaded", () => {
       e.preventDefault();
       const message = buildQuoteMessage();
       if (!message) return;
+      trackEvent("generate_lead", {
+        method: "whatsapp_quote_form",
+        service: document.getElementById("qProduct")?.value || "",
+        city: document.getElementById("qCity")?.value.trim() || "Pasto, Nariño"
+      });
       const url = `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(message)}`;
       window.open(url, "_blank", "noopener,noreferrer");
     });
@@ -635,6 +675,11 @@ document.addEventListener("DOMContentLoaded", () => {
     sendEmailQuoteBtn.addEventListener("click", () => {
       const message = buildQuoteMessage();
       if (!message) return;
+      trackEvent("generate_lead", {
+        method: "email_quote_form",
+        service: document.getElementById("qProduct")?.value || "",
+        city: document.getElementById("qCity")?.value.trim() || "Pasto, Nariño"
+      });
       const subject = "Solicitud de cotización — Acrílicos 3D Studio";
       window.location.href = `mailto:${config.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
     });
